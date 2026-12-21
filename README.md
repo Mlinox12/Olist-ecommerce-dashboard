@@ -7,17 +7,17 @@ An interactive, two-page Power BI executive and logistics dashboard built on the
 ### Executive Overview
 High-level summary of revenue, order volume, average order value, month-over-month growth, top product categories, payment method mix, and revenue trends over time.
 
-![Executive Overview](Page 1.png)
+![Executive Overview](Page_1.png)
 
 ### Logistics & Delivery Performance
 Operational view tracking SLA compliance, average delivery times, late order volume, monthly on-time delivery trends, and state-by-state delivery bottlenecks.
 
-![Logistics & Delivery Performance](Page 2.png)
+![Logistics & Delivery Performance](Page_2.png)
 
 ## Data Model
 Built using a star-schema structure linking `clean orders`, `clean customers`, `clean order_items`, `clean order_payments`, `clean products`, `clean sellers`, a dedicated `Calendar` table, and a separate `_Measures` table for organized DAX calculations.
 
-![Data Model View](Model View.png)
+![Data Model View](Model_view.png)
 
 ## Key Features
 - **App-Rail Navigation:** Full-height left sidebar (`#E2E8F0` soft slate tint) with styled Page Navigator tabs (Default, Hover, and Selected states) and docked `Year` and `product_category` slicers.
